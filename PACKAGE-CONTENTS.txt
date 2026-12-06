@@ -1,0 +1,10 @@
+BEYOND THE EVERYDAY — GITHUB PACKAGE
+
+Prototype: index.html (preserved byte-for-byte from the final supplied prototype)
+SHA-256: 76985dfa6e0155c40489cb6b933a2ad24a1d29e4549197387874c534b3a6e36d
+Documentation: 11 Markdown files in docs/
+Screenshots: 4 rendered UI-state captures in assets/screenshots/
+Diagrams: 3 diagrams in PNG, SVG and editable Graphviz DOT formats in assets/diagrams/
+README: recruiter-facing project overview with links and previews
+
+Note: Screenshots are rendered captures of UI states present in the supplied HTML. Diagram files are portfolio documentation, not prototype functionality.

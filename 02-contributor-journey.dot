@@ -1,0 +1,8 @@
+digraph G { graph [rankdir=LR,bgcolor="white",pad="0.25",nodesep="0.35",ranksep="0.5",label="CONTRIBUTOR JOURNEY",labelloc=t,fontname="Arial",fontsize=20]; node [shape=box,style="rounded,filled",fillcolor="#eef5ef",color="#4f876d",fontname="Arial",fontsize=11,margin="0.18,0.12"]; edge [color="#77756e",fontname="Arial",fontsize=9,arrowsize=.7]; A[label="Sign in
+Same account"]; B[label="Select contributor
+role"]; C[label="Create separate profile
+Intro · skills · experience"]; D[label="Set preferences
+Format · radius
+Availability · rate"]; E[label="Profile saved
+in demo"]; F[label="Future live flow
+Review & accept requests"]; A->B->C->D->E->F; }

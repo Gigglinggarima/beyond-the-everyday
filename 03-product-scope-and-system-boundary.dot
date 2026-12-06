@@ -1,0 +1,7 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad="0.25",nodesep="0.3",ranksep="0.45",label="PROTOTYPE SCOPE & FUTURE SYSTEM BOUNDARY",labelloc=t,fontname="Arial",fontsize=18]; node [shape=box,style="rounded,filled",fontname="Arial",fontsize=10,margin="0.18,0.12"]; subgraph cluster_demo {label="CURRENT FRONT-END DEMO";color="#c99d20";style="rounded"; A[label="Standalone HTML
+Embedded CSS + JavaScript",fillcolor="#fff8df",color="#c99d20"]; B[label="Demo login & role selection",fillcolor="#fff8df",color="#c99d20"]; C[label="Catalogue, request forms
+Profiles & sample screens",fillcolor="#fff8df",color="#c99d20"]; D[label="Browser localStorage
+Demo profile persistence",fillcolor="#fff8df",color="#c99d20"]; A->B->C->D;} subgraph cluster_future {label="FUTURE PRODUCTION CAPABILITIES — PROPOSAL ONLY";color="#6e8ca5";style="rounded,dashed"; E[label="Secure identity & profiles",fillcolor="#eef3f7",color="#6e8ca5"]; F[label="Catalogue, availability
+matching & booking lifecycle",fillcolor="#eef3f7",color="#6e8ca5"]; G[label="Payments, payouts
+notifications & support",fillcolor="#eef3f7",color="#6e8ca5"]; H[label="Verification, safety
+audit & incident workflows",fillcolor="#eef3f7",color="#6e8ca5"]; E->F->G; F->H;} D->E[style=dashed,label="requires future build",fontname="Arial",fontsize=9,color="#6e8ca5"]; }
